@@ -114,6 +114,6 @@ toolbox enter dev
 
 Since the Fedora 44 image still uses OpenSSL 3, you won't need to juggle between packages for OpenSSL 3 and 4 and you won't need to build and install a standalone version of OpenSSL 3.5. You would just need to install the required dependencies to build Python and Ruby using [pyenv](https://github.com/pyenv/pyenv/wiki#suggested-build-environment) and [rbenv](https://github.com/rbenv/ruby-build/wiki#suggested-build-environment).
 
-The drawback of building and using Python and Ruby within a environment is that you may need to enter into the environment to use either even if you have pyenv and rbenv set up outside and inside the environment.
+The drawback of building and using Python and Ruby within a Toolbox environment is that you may need to enter into the environment to use either even if you have pyenv and rbenv set up outside and inside the environment.
 
 I did briefly test building Ruby with rbenv within the environment and get it working with Bundler and Jekyll, but it may not work for all use cases.
